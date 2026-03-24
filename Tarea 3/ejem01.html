@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Menú Desplegable</title>
+
+<style>
+body { font-family: Arial; }
+
+.menu {
+    background: #333;
+    padding: 10px;
+}
+
+.menu button {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.submenu {
+    display: none;
+    background: #555;
+}
+
+.submenu a {
+    display: block;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    background: #777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+    <button onclick="toggleMenu()">Productos ▼</button>
+    <div class="submenu" id="submenu">
+        <a href="#">Laptop</a>
+        <a href="#">Celular</a>
+        <a href="#">Audífonos</a>
+    </div>
+</div>
+
+<script>
+function toggleMenu() {
+    let menu = document.getElementById("submenu");
+    menu.style.display = (menu.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
